@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ushbu kitob xaqida</title>
+</head>
+<body>
+<div style="border: 5px solid blue; padding: 20px; text-align: center; width: 600px; margin: 0 auto;">
+    <h1 style="color: yellow;">Batafsil</h1>
+    <img src="{{ kino.image.url }}" style="width: 100%; border: 5px solid red;">
+
+    <div style="border: 5px solid green; margin-top: 20px; text-align: left; padding: 10px; font-size: 20px;">
+        <p style="color: green;">name: {{ kino.name }}</p>
+        <p>description: {{ kino.description }}</p>
+        <p style="color: dodgerblue;">category: {{ kino.category }}</p>
+        <p style="color: yellow;">time: {{ kino.time }}</p>
+        <p style="color: brown;">price: {{ kino.price }}</p>
+        <p style="color: grey;">invented_date: {{ kino.invented_date }}</p>
+    </div>
+    <a href="{% url 'home' %}"><button style="margin: 20px auto; padding: 10px 20px;">Orqaga</button></a>
+</div>
+</body>
+</html>

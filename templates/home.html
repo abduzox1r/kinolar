@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Kinolar</title>
+</head>
+<body>
+
+    <h1 style="text-align: center; color: red; border: 5px solid yellow; width: 300px; margin: 20px auto;">
+        KINOLAR
+    </h1>
+
+<div style="margin-left:500px; display: flex; gap: 30px;">
+    {% for k in kinolar|slice:":3" %}
+    <div style="border: 5px solid green; padding: 10px; text-align: center; width: 200px;">
+
+        <a href="{% url 'kino_detail' k.pk %}">
+
+            <img src="{{ k.image.url }}" style="width: 100%; height: 250px; object-fit: cover;">
+            <p style="font-weight: bold; margin-top: 10px;">{{ k.name }}</p>
+
+        </a>
+    </div>
+    {% endfor %}
+</div>
+    </div>
+
+    <hr style="margin: 40px 0;">
+
+    <div style="width: 80%; margin: 0 auto;">
+        {% for k in kinolar|slice:"3:6" %}
+        <div style="border: 2px solid orange; margin: 15px; padding: 15px; ">
+            <a href="{% url 'kino_detail' k.pk %}" style="text-decoration: none; color: blue; font-size: 18px; font-family: sans-serif;">
+                <strong>{{ k.name }}</strong> | {{ k.description }}
+            </a>
+        </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>
